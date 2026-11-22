@@ -330,7 +330,8 @@ Because the tablet supports **Project Treble** and **Dynamic Partitions**, you c
 
 If your device ever bootloops or you need to restore 100% factory untouched state, you can download the stock partition backup package directly from GitHub Releases:
 
-👉 **[📥 Download Stock Original Partitions (Acer_One_8_Stock_Original_Partitions.zip)](https://github.com/codeturbulent/Acerone8_/releases/download/v2.0/Acer_One_8_Stock_Original_Partitions.zip)**
+👉 **[📥 Download Stock Original Partitions (boot, init_boot, vbmeta)](https://github.com/codeturbulent/Acerone8_/releases/download/v2.0/Acer_One_8_Stock_Original_Partitions.zip)**  
+👉 **[📥 Download Stock System & Vendor Images (system.img & vendor.img)](https://github.com/codeturbulent/Acerone8_/releases/download/v2.0/Acer_One_8_System_and_Vendor_Images.zip)**
 
 Extract the images into `tablet_backup/STOCK_ORIGINALS/` and flash them via Fastboot (both A and B slots):
 
