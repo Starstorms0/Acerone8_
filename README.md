@@ -301,7 +301,6 @@ fi
 Because the tablet supports **Project Treble** and **Dynamic Partitions**, you can flash pure LineageOS GSIs:
 
 1. Download an **ARM64 A/B GSI** (e.g. - [Android 16 GSI binaries](https://developer.android.com/about/versions/16/gsi-release-notes-qpr) look for `ARM64` Vanilla or `ARM64+GMS` with GApps).
-2
 2. Extract the file to get `system.img` in your `Acerone8_` folder.
 3. Reboot to **Fastbootd** (Userspace Fastboot) and flash:
 
